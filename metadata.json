@@ -1,0 +1,6 @@
+{
+  "name": "Taffykids Storefront",
+  "description": "Playful editorial children's fashion e-commerce storefront with age, gender, trend, and occasion discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

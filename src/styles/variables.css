@@ -1,0 +1,15 @@
+:root {
+  --background: #ffffff;
+  --surface: #f8f7f4;
+  --surface-elevated: #f1efe9;
+  --foreground: #141413;
+  --muted-foreground: #686661;
+  --border: #e7e5e4;
+  --primary: #e11d48;
+  --primary-hover: #be123c;
+  --primary-foreground: #ffffff;
+  --accent: #f59e0b;
+  --accent-soft: #fffbeb;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
